@@ -128,7 +128,7 @@ for file in skill_files:
         errors.append(f"{file}: mike-type must be {expected_type}")
 
     if file.parent.parent.name.endswith("-pack") and metadata.get("mike-availability") != "add-on":
-        errors.append(f"{file}: workflows inside packs must use mike-availability add-on")
+        errors.append(f"{file}: skills inside packs must use mike-availability add-on")
 
     if expected_type == "tabular":
         if canonical_instructions not in text:
@@ -141,7 +141,7 @@ for file in skill_files:
     asset_documents = docx_assets(file.parent)
     if (referenced_documents or asset_documents) and expected_type != "assistant":
         errors.append(
-            f"{file}: DOCX assets are only supported for assistant workflows"
+            f"{file}: DOCX assets are only supported for assistant skills"
         )
 
     for reference in sorted(referenced_documents):
@@ -293,10 +293,10 @@ for file in pack_files:
 
     actual = sorted(path.parent.name for path in folder.glob("*/SKILL.md"))
     if sorted(workflows) != actual:
-        errors.append(f"{file}: manifest workflows must match its child workflow folders")
+        errors.append(f"{file}: manifest workflows must match its child skill folders")
 
 if errors:
     print("\n".join(errors), file=sys.stderr)
     raise SystemExit(1)
 
-print(f"Validated {len(skill_files)} workflows, {len(column_files)} column files, and {len(pack_files)} packs.")
+print(f"Validated {len(skill_files)} skills, {len(column_files)} column files, and {len(pack_files)} packs.")

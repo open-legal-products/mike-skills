@@ -1,21 +1,21 @@
 # Contributing
 
-Contributions to Mike Legal Workflows are welcome. Keep changes focused,
+Contributions to Mike Legal Skills are welcome. Keep changes focused,
 portable, and easy to review.
 
-## Workflow Requirements
+## Skill Requirements
 
 - Follow the repository structure documented in `README.md`.
-- Keep the workflow folder, frontmatter `name`, and slug of
+- Keep the skill folder, frontmatter `name`, and slug of
   `metadata.mike-display-name` aligned.
 - Use only string values in `metadata`.
-- Use `mike-availability: "system"` only for workflows approved to ship with
-  Mike. New community workflows should normally use `add-on`.
+- Use `mike-availability: "system"` only for skills approved to ship with
+  Mike. New community skills should normally use `add-on`.
 - Keep instructions lightweight and harness-neutral. Do not include CLI
   commands, named harness tools, or implementation-specific object models.
 - Do not invent legal conclusions that are unsupported by the source material.
-- Preserve stable workflow and pack identifiers after publication.
-- Store assistant workflow document templates under `assets/` and reference
+- Preserve stable skill and pack identifiers after publication.
+- Store assistant skill document templates under `assets/` and reference
   each relative path in `SKILL.md`.
 
 ## Tabular Reviews
@@ -31,7 +31,7 @@ portable, and easy to review.
 python3 workflow-schema/generate-tabular-skills.py
 ```
 
-Place workflow-specific guidance in a separate heading after the generated
+Place skill-specific guidance in a separate heading after the generated
 instruction block so regeneration preserves it.
 
 ## Validation
@@ -46,4 +46,4 @@ python3 workflow-schema/validate-workflows.py
 
 By contributing, you confirm that you have the right to submit the material
 under its stated license. Follow `PROVENANCE.md` for adapted or third-party
-workflows and `VERSIONING.md` when changing published workflows.
+skills and `VERSIONING.md` when changing published skills.
