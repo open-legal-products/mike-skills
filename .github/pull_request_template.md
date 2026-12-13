@@ -1,11 +1,11 @@
 ## Summary
 
-Describe the workflow or schema change and why it is needed.
+Describe the skill or schema change and why it is needed.
 
 ## Checklist
 
-- [ ] Workflow folder, `name`, and `mike-display-name` slug match.
-- [ ] Workflow or pack version was updated according to `VERSIONING.md`.
+- [ ] Skill folder, `name`, and `mike-display-name` slug match.
+- [ ] Skill or pack version was updated according to `VERSIONING.md`.
 - [ ] Instructions are lightweight and harness-neutral.
 - [ ] New or adapted content complies with `PROVENANCE.md`.
 - [ ] Tabular instructions were regenerated when the canonical baseline changed.

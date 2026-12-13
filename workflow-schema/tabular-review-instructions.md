@@ -1,7 +1,7 @@
 # Standard Tabular Review Instructions
 
 Every tabular review `SKILL.md` should include the following baseline
-instructions. A workflow may add subject-specific guidance where needed.
+instructions. A skill may add subject-specific guidance where needed.
 
 ```markdown
 ## Instructions

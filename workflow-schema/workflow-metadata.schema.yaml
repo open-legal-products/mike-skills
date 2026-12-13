@@ -1,6 +1,6 @@
 "$schema": "https://json-schema.org/draft/2020-12/schema"
-title: "Mike workflow SKILL.md frontmatter"
-description: "The Agent Skills frontmatter format with Mike workflow metadata."
+title: "Mike skill SKILL.md frontmatter"
+description: "The Agent Skills frontmatter format with Mike skill metadata."
 type: object
 additionalProperties: false
 required:
@@ -41,7 +41,7 @@ properties:
         type: string
         pattern: '^[0-9]+\.[0-9]+\.[0-9]+(?:-[0-9A-Za-z.-]+)?$'
       author:
-        description: "Name of the workflow author or publishing organisation."
+        description: "Name of the skill author or publishing organisation."
         type: string
         minLength: 1
       language:
@@ -55,7 +55,7 @@ properties:
           - assistant
           - tabular
       mike-availability:
-        description: Whether the workflow ships with Mike or is installed as an add-on.
+        description: Whether the skill ships with Mike or is installed as an add-on.
         enum:
           - system
           - add-on
