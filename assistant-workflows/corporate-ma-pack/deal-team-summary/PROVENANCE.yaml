@@ -1,0 +1,47 @@
+key: deal-team-summary
+display-name: Deal Team Summary
+collection: assistant-workflows
+pack: corporate-ma
+source:
+  repository: hythevc/awesome-legal-skills
+  commit: fb457cc64ec61dc11a71ebe3d7ddc1713fc1e0b5
+  path: skills/deal-team-summary
+  name: deal-team-summary
+  version: 1.0.2
+licence:
+  declared: Apache-2.0
+  in-file: LICENSE
+  evidence: file
+author-confirmation:
+  status: not-required
+  reference: null
+review-by: 2027-06-30
+source-file-sha256:
+  LICENSE: cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  SKILL.md: 58f5158fc256568694e86cd422ae025f62fff3ee4488e8ac20273234bf62b599
+dropped-files: []
+dropped-frontmatter-keys: []
+rewritten-script-spans: []
+edits-applied:
+  - file: SKILL.md
+    op: deleteSection
+    reason: Claude Code plugin matter and context machinery has no equivalent in this application
+    category: platform
+  - file: SKILL.md
+    op: deleteSection
+    reason: Claude Code plugin matter and context machinery has no equivalent in this application
+    category: platform
+  - file: SKILL.md
+    op: replace
+    reason: Claude Code plugin paths and slash-command prefixes replaced with plain prose
+    category: platform
+  - file: SKILL.md
+    op: replace
+    reason: Claude Code plugin paths and slash-command prefixes replaced with plain prose
+    category: platform
+  - file: SKILL.md
+    op: appendSection
+    reason: jurisdiction-neutral workflows state that they are procedure, not one country's law
+    category: accuracy
+waivers: []
+reviewers: []

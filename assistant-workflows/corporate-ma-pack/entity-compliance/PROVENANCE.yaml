@@ -1,0 +1,48 @@
+key: entity-compliance
+display-name: Entity Compliance
+collection: assistant-workflows
+pack: corporate-ma
+source:
+  repository: hythevc/awesome-legal-skills
+  commit: fb457cc64ec61dc11a71ebe3d7ddc1713fc1e0b5
+  path: skills/entity-compliance
+  name: entity-compliance
+  version: 1.0.2
+licence:
+  declared: Apache-2.0
+  in-file: LICENSE
+  evidence: file
+author-confirmation:
+  status: not-required
+  reference: null
+review-by: 2027-06-30
+source-file-sha256:
+  LICENSE: cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  SKILL.md: fb1e16f9bc4212927ed2d78c6ba2e17c33a541e1e6aab38919a167f94def3ad5
+dropped-files: []
+dropped-frontmatter-keys:
+  - argument-hint
+rewritten-script-spans: []
+edits-applied:
+  - file: SKILL.md
+    op: replace
+    reason: Claude Code plugin paths and slash-command prefixes replaced with plain prose
+    category: platform
+  - file: SKILL.md
+    op: replace
+    reason: Claude Code plugin paths and slash-command prefixes replaced with plain prose
+    category: platform
+  - file: SKILL.md
+    op: replace
+    reason: Claude Code plugin paths and slash-command prefixes replaced with plain prose
+    category: platform
+  - file: SKILL.md
+    op: replace
+    reason: Claude Code plugin paths and slash-command prefixes replaced with plain prose
+    category: platform
+  - file: SKILL.md
+    op: replace
+    reason: Claude Code command preamble replaced with plain instructions
+    category: platform
+waivers: []
+reviewers: []

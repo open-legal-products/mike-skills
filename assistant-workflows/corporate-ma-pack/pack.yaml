@@ -1,0 +1,23 @@
+$schema: ../../workflow-schema/pack.schema.yaml
+id: corporate-ma
+title: "Corporate and M&A"
+description: "Transaction workflows for diligence, disclosure schedules, closing, board approvals and post-closing integration. Every workflow produces drafts for lawyer review and keeps its own licence."
+publisher:
+  name: "[Company legal name]"
+  url: "https://glossa-two.vercel.app"
+license: LicenseRef-per-workflow
+version: "1.0.0"
+source:
+  repo: https://github.com/hythevc/awesome-legal-skills
+  ref: fb457cc64ec61dc11a71ebe3d7ddc1713fc1e0b5
+workflows:
+  - board-minutes
+  - closing-checklist
+  - deal-team-summary
+  - diligence-issue-extraction
+  - entity-compliance
+  - integration-management
+  - material-contract-schedule
+  - written-consent
+required_connectors: []
+# collection: assistant-workflows

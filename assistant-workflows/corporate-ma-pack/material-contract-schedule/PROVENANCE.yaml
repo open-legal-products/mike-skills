@@ -1,0 +1,44 @@
+key: material-contract-schedule
+display-name: Material Contract Schedule
+collection: assistant-workflows
+pack: corporate-ma
+source:
+  repository: hythevc/awesome-legal-skills
+  commit: fb457cc64ec61dc11a71ebe3d7ddc1713fc1e0b5
+  path: skills/material-contract-schedule
+  name: material-contract-schedule
+  version: 1.0.2
+licence:
+  declared: Apache-2.0
+  in-file: LICENSE
+  evidence: file
+author-confirmation:
+  status: not-required
+  reference: null
+review-by: 2027-06-30
+source-file-sha256:
+  LICENSE: cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  SKILL.md: 290490afc2ca73e881efa40e9e67e7f6594345b23d1490381a45bdf6de41834f
+dropped-files: []
+dropped-frontmatter-keys:
+  - argument-hint
+rewritten-script-spans: []
+edits-applied:
+  - file: SKILL.md
+    op: deleteSection
+    reason: Claude Code plugin matter and context machinery has no equivalent in this application
+    category: platform
+  - file: SKILL.md
+    op: deleteSection
+    reason: Claude Code plugin matter and context machinery has no equivalent in this application
+    category: platform
+  - file: SKILL.md
+    op: replace
+    reason: Claude Code command preamble replaced with plain instructions
+    category: platform
+  - file: SKILL.md
+    op: appendSection
+    reason: jurisdiction-neutral workflows state that they are procedure, not one country's law
+    category: accuracy
+waivers: []
+reviewers: []
